@@ -4,7 +4,7 @@ Yes, you can use plain Bash to automate your tasks, but this task runner provide
 
 **Q:** Why should I use it?
 
-* For running simple tasks in Bash;
+* For automating various tasks with the usual Bash scripts;
 * It's lightweight and easy to vendor within your project; (just `src/runner.sh`)
 
 **Q:** Why not to use `make` / `ant` / ...?
